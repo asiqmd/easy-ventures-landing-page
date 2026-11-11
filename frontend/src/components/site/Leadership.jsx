@@ -81,7 +81,11 @@ export default function Leadership() {
                 <img
                   src={LEADER_ASSETS[i]}
                   alt={p.name}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={`h-full w-full object-cover transition-transform duration-700 ${
+                    LEADER_ASSETS[i] === "/team/07-mohammad-inzamam.jpeg"
+                      ? "origin-[center_25%] scale-[1.18] object-[center_10%] group-hover:scale-[1.24]"
+                      : "group-hover:scale-105"
+                  }`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-white/40 via-transparent to-transparent" />
               </div>
