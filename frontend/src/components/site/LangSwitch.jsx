@@ -7,7 +7,7 @@ export default function LangSwitch({ className = "" }) {
       key={code}
       onClick={() => setLang(code)}
       data-testid={`lang-switch-${code}`}
-      className={`px-3 py-1.5 text-xs font-medium tracking-wide transition-colors ${
+      className={`min-h-11 px-4 text-sm sm:min-h-9 sm:px-3 sm:text-xs font-medium tracking-wide transition-colors ${
         lang === code ? "bg-slate-900 text-white" : "text-slate-600 hover:text-slate-900"
       }`}
       aria-pressed={lang === code}
