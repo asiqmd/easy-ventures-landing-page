@@ -22,13 +22,13 @@ const bn = {
     live: "লাইভ",
     online: "রাস্তায় আছি",
     liveNetwork: "সারা দেশে চলছি",
-    citiesConnectedShort: "দেশের একমাত্র ইন্ডাস্ট্রিয়াল ট্রান্সপোর্ট",
+    citiesConnectedShort: "ইন্ডাস্ট্রিয়াল ট্রান্সপোর্ট সলিউশন",
   },
   hero: {
     overline: "ইজি ভেঞ্চারস গ্রুপ",
     truckAlt: "বাংলাদেশের জাতীয় মহাসড়কে চলমান একটি পণ্যবাহী ট্রাক",
-    headline: ["পণ্য পৌঁছাই,", "ইট জোগাই,", "সফটওয়্যার বানাই"],
-    sub: "ইজি ভেঞ্চারস চারটি প্রতিষ্ঠানের একটি গ্রুপ। আমরা শিল্পপ্রতিষ্ঠানকে ট্রাক দিই, নির্মাণের উপকরণ সরবরাহ করি আর সফটওয়্যার বানাই।",
+    headline: ["আমরা লজিস্টিকস সেবা দিই,", "নির্মাণ উপকরণ সরবরাহ করি", "এবং সফটওয়্যার তৈরি করি"],
+    sub: "ইজি ভেঞ্চারস একটি বহুমুখী গ্রুপ অব কোম্পানিজ, যা লজিস্টিকস সহায়তা, নির্মাণ উপকরণ সরবরাহ এবং সফটওয়্যার ও প্রযুক্তি সমাধানের মাধ্যমে ব্যবসার প্রবৃদ্ধি এগিয়ে নিচ্ছে।",
     ctaExplore: "আমাদের প্রতিষ্ঠান দেখুন",
     ctaContact: "যোগাযোগ করুন",
     metrics: [
@@ -251,13 +251,13 @@ const en = {
     live: "Live",
     online: "Moving",
     liveNetwork: "Running nationwide",
-    citiesConnectedShort: "Bangladesh's only industrial transport",
+    citiesConnectedShort: "Industrial transport solution",
   },
   hero: {
     overline: "Easy Ventures Group",
     truckAlt: "A cargo truck travelling on a national highway in Bangladesh",
-    headline: ["We run trucks,", "supply bricks,", "build software"],
-    sub: "Easy Ventures is a group of four companies. We supply trucks to industry and materials to construction, and we build software.",
+    headline: ["We provide logistics,", "supply construction materials,", "and build software"],
+    sub: "Easy Ventures is a diversified group of companies driving business growth through logistics support, construction materials supply, and software & technology solutions.",
     ctaExplore: "See our companies",
     ctaContact: "Contact us",
     metrics: [

@@ -65,12 +65,12 @@
     }
     /* Scales with width and height, so the buttons stay on screen on short laptops */
     .hero-title {
-        font-size: clamp(2.125rem, 10vw, 3.25rem);
+        font-size: clamp(1.75rem, 8.4vw, 3.25rem);
         line-height: 1.16;
     }
     @media (min-width: 1024px) {
         .hero-title {
-            font-size: clamp(2.25rem, min(5vw, 9svh), 4.2rem);
+            font-size: clamp(1.875rem, min(3.1vw, 9svh), 2.75rem);
         }
     }
     /* Text is never hidden: it only slides, so it can be read before the animation runs */

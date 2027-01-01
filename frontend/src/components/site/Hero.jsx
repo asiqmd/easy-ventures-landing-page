@@ -61,7 +61,7 @@ export default function Hero() {
 
           <h1 className="hero-title font-display font-light tracking-tight text-slate-900">
             {t.hero.headline.map((line, i) => (
-              <span key={i} className="hero-rise block" style={{ animationDelay: `${i * 70}ms` }}>
+              <span key={i} className="hero-rise text-balance block" style={{ animationDelay: `${i * 70}ms` }}>
                 {i === t.hero.headline.length - 1 ? (
                   <span className="text-gradient-blue font-medium">{line}</span>
                 ) : (
