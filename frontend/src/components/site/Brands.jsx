@@ -21,10 +21,10 @@ const BrandCard = ({ brand, index, t }) => {
       transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: Math.min(index, 3) * 0.08 }}
       data-testid={`brand-card-${brand.id}`}
       data-cursor={brand.url ? "hover" : undefined}
-      className={`group relative flex w-[85vw] shrink-0 snap-start self-stretch flex-col overflow-hidden rounded-3xl glass transition-all duration-500 sm:w-[380px] lg:w-[calc((100%-3rem)/3)] ${brand.url ? "hover:-translate-y-2 hover:glow-blue" : ""}`}
+      className={`group relative flex w-[85vw] shrink-0 snap-start self-stretch flex-col overflow-hidden rounded-3xl glass transition-all duration-500 sm:w-[380px] lg:w-[calc((100%-3rem)/3)] xl:w-[calc((100%-4.5rem)/4)] ${brand.url ? "hover:-translate-y-2 hover:glow-blue" : ""}`}
     >
       <div
-        className="relative h-48 overflow-hidden sm:h-56"
+        className="relative h-48 overflow-hidden sm:h-56 xl:aspect-[3/2] xl:h-auto"
         style={{ backgroundColor: brand.bg }}
       >
         <img
@@ -35,7 +35,7 @@ const BrandCard = ({ brand, index, t }) => {
         />
       </div>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-7">
+      <div className="flex flex-1 flex-col p-5 sm:p-7 xl:p-6">
         <span className="text-xs uppercase tracking-[0.2em]" style={{ color: brand.accent }}>
           {copy.tag}
         </span>
@@ -100,7 +100,8 @@ export default function Brands() {
             </h2>
           </Reveal>
 
-          <Reveal delay={0.1}>
+          {/* All four cards fit from xl up, so there is nothing to scroll */}
+          <Reveal delay={0.1} className="xl:hidden">
             <div className="flex items-center gap-3">
               <button
                 type="button"
