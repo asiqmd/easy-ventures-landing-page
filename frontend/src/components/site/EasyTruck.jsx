@@ -65,23 +65,23 @@ const TruckDashboard = ({ t }) => (
 export default function EasyTruck() {
   const t = useT();
   return (
-    <section id="easy-truck" className="relative overflow-hidden bg-white py-28 lg:py-36">
+    <section id="easy-truck" className="relative overflow-hidden bg-white py-16 sm:py-24 lg:py-28">
       <div className="pointer-events-none absolute right-0 top-20 h-96 w-96 rounded-full bg-electric/10 blur-[130px]" />
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-10">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 lg:gap-14 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-10">
         <Reveal>
           <Overline>{t.easyTruck.overline}</Overline>
-          <h2 className="mt-4 font-display text-4xl font-light tracking-tight text-slate-900 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-slate-900 sm:text-5xl">
             {t.easyTruck.titleBefore}<span className="text-gradient-blue font-medium">{t.easyTruck.titleAccent}</span>
           </h2>
-          <p className="mt-6 max-w-md text-lg leading-relaxed text-slate-600">{t.easyTruck.body}</p>
-          <div className="mt-8 grid grid-cols-2 gap-4">
+          <p className="mt-4 max-w-md text-base sm:mt-6 sm:text-lg leading-relaxed text-slate-600">{t.easyTruck.body}</p>
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-4">
             {t.easyTruck.features.map((f, i) => (
-              <div key={f.title} className="rounded-2xl glass p-5">
+              <div key={f.title} className="rounded-2xl glass p-4 sm:p-5">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-electric/10 text-electric">
                   <Icon name={TRUCK_FEATURE_ICONS[i]} className="h-5 w-5" />
                 </div>
                 <h3 className="font-display text-base font-medium text-slate-900">{f.title}</h3>
-                <p className="mt-1 text-xs text-slate-500">{f.text}</p>
+                <p className="mt-1 text-sm leading-snug text-slate-600">{f.text}</p>
               </div>
             ))}
           </div>
@@ -91,7 +91,7 @@ export default function EasyTruck() {
             rel="noopener noreferrer"
             data-testid="discover-easy-truck-btn"
             data-cursor="hover"
-            className="group mt-8 inline-flex items-center gap-2 rounded-full bg-electric px-7 py-3.5 text-sm font-medium text-white transition-all hover:bg-[#0052cc] hover:glow-blue"
+            className="group mt-6 flex min-h-12 items-center justify-center gap-2 sm:mt-8 sm:inline-flex rounded-full bg-electric px-7 py-3.5 text-sm font-medium text-white transition-all hover:bg-[#0052cc] hover:glow-blue"
           >
             {t.easyTruck.cta}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

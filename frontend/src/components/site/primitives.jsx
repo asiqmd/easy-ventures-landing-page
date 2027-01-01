@@ -1,12 +1,50 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import CountUp from "react-countup";
-import * as Icons from "lucide-react";
+import {
+  BarChart3,
+  Boxes,
+  BrainCircuit,
+  Circle,
+  Cpu,
+  Gauge,
+  HardHat,
+  HeartHandshake,
+  IdCard,
+  Leaf,
+  Lightbulb,
+  MapPinned,
+  PackageSearch,
+  PiggyBank,
+  Route,
+  Satellite,
+  ShieldCheck,
+} from "lucide-react";
 import { fadeUp, stagger, viewport } from "@/lib/motion";
 import { useLanguage, toBnDigits } from "@/i18n/LanguageContext";
 
+// Named imports keep the full icon library out of the bundle. Add new icons here.
+const ICONS = {
+  BarChart3,
+  Boxes,
+  BrainCircuit,
+  Cpu,
+  Gauge,
+  HardHat,
+  HeartHandshake,
+  IdCard,
+  Leaf,
+  Lightbulb,
+  MapPinned,
+  PackageSearch,
+  PiggyBank,
+  Route,
+  Satellite,
+  ShieldCheck,
+};
+
 export const Icon = ({ name, className }) => {
-  const Cmp = Icons[name] || Icons.Circle;
+  const Cmp = ICONS[name] || Circle;
   return <Cmp className={className} strokeWidth={1.5} />;
 };
 

@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import "@/App.css";
+import { MotionConfig } from "framer-motion";
 import { ReactLenis } from "lenis/react";
 import { Toaster } from "@/components/ui/sonner";
 import { LanguageProvider } from "@/i18n/LanguageContext";
+import { useMediaQuery } from "@/hooks/use-media-query";
 import Landing from "@/pages/Landing";
 
 // Custom cursor with magnetic glow
@@ -64,14 +66,17 @@ const CustomCursor = () => {
 };
 
 function App() {
+  const hasMouse = useMediaQuery("(min-width: 1024px) and (hover: hover) and (pointer: fine)");
   return (
     <div className="App">
       <LanguageProvider>
+        <MotionConfig reducedMotion="user">
         <ReactLenis root options={{ lerp: 0.09, smoothWheel: true }}>
-          <CustomCursor />
+          {hasMouse && <CustomCursor />}
           <Landing />
           <Toaster position="bottom-right" theme="light" richColors />
         </ReactLenis>
+        </MotionConfig>
       </LanguageProvider>
     </div>
   );

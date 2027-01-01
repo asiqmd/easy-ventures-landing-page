@@ -15,7 +15,7 @@ const BrickDashboard = ({ t }) => (
     </div>
 
     <div className="relative mb-4 h-32 overflow-hidden rounded-2xl border border-slate-200">
-      <img src={IMAGES.bridge} alt="" className="h-full w-full object-cover" />
+      <img src={IMAGES.bridge} alt="" loading="lazy" className="h-full w-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 to-transparent" />
       <div className="absolute bottom-3 left-3 rounded-lg bg-white px-3 py-1.5 text-xs font-medium text-slate-900 shadow">
         {t.easyBrick.dashboard.projectLabel}
@@ -58,27 +58,27 @@ const BrickDashboard = ({ t }) => (
 export default function EasyBrick() {
   const t = useT();
   return (
-    <section id="easy-brick" className="relative overflow-hidden bg-[#EDF1F7] py-28 lg:py-36">
+    <section id="easy-brick" className="relative overflow-hidden bg-[#EDF1F7] py-16 sm:py-24 lg:py-28">
       <div className="pointer-events-none absolute left-0 bottom-10 h-96 w-96 rounded-full bg-safety/10 blur-[130px]" />
-      <div className="mx-auto grid max-w-7xl items-center gap-14 px-4 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-10">
+      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 lg:gap-14 sm:px-6 lg:grid-cols-2 lg:gap-20 lg:px-10">
         <Reveal className="order-2 lg:order-1">
           <BrickDashboard t={t} />
         </Reveal>
 
         <Reveal delay={0.1} className="order-1 lg:order-2">
           <Overline className="!text-safety">{t.easyBrick.overline}</Overline>
-          <h2 className="mt-4 font-display text-4xl font-light tracking-tight text-slate-900 sm:text-5xl">
+          <h2 className="mt-4 font-display text-3xl font-light tracking-tight text-slate-900 sm:text-5xl">
             {t.easyBrick.titleBefore}<span className="font-medium text-safety">{t.easyBrick.titleAccent}</span>
           </h2>
-          <p className="mt-6 max-w-md text-lg leading-relaxed text-slate-600">{t.easyBrick.body}</p>
-          <div className="mt-8 grid grid-cols-2 gap-4">
+          <p className="mt-4 max-w-md text-base sm:mt-6 sm:text-lg leading-relaxed text-slate-600">{t.easyBrick.body}</p>
+          <div className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-4">
             {t.easyBrick.features.map((f, i) => (
-              <div key={f.title} className="rounded-2xl glass p-5">
+              <div key={f.title} className="rounded-2xl glass p-4 sm:p-5">
                 <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-safety/10 text-safety">
                   <Icon name={BRICK_FEATURE_ICONS[i]} className="h-5 w-5" />
                 </div>
                 <h3 className="font-display text-base font-medium text-slate-900">{f.title}</h3>
-                <p className="mt-1 text-xs text-slate-500">{f.text}</p>
+                <p className="mt-1 text-sm leading-snug text-slate-600">{f.text}</p>
               </div>
             ))}
           </div>
@@ -88,7 +88,7 @@ export default function EasyBrick() {
             rel="noopener noreferrer"
             data-testid="discover-easy-brick-btn"
             data-cursor="hover"
-            className="group mt-8 inline-flex items-center gap-2 rounded-full bg-safety px-7 py-3.5 text-sm font-medium text-white transition-all hover:bg-[#e65100] hover:glow-orange"
+            className="group mt-6 flex min-h-12 items-center justify-center gap-2 sm:mt-8 sm:inline-flex rounded-full bg-safety px-7 py-3.5 text-sm font-medium text-white transition-all hover:bg-[#e65100] hover:glow-orange"
           >
             {t.easyBrick.cta}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

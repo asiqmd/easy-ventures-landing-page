@@ -10,7 +10,6 @@ import Culture from "@/components/site/Culture";
 import EasyTruck from "@/components/site/EasyTruck";
 import EasyBrick from "@/components/site/EasyBrick";
 import WhyChooseUs from "@/components/site/WhyChooseUs";
-import Testimonials from "@/components/site/Testimonials";
 import Contact from "@/components/site/Contact";
 import Footer from "@/components/site/Footer";
 
@@ -36,7 +35,6 @@ export default function Landing() {
         <EasyTruck />
         <EasyBrick />
         <WhyChooseUs />
-        <Testimonials />
         <Contact />
       </main>
       <Footer />
