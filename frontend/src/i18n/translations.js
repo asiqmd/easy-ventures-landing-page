@@ -64,7 +64,7 @@ const bn = {
         description: "শিল্পপ্রতিষ্ঠানের জন্য সফটওয়্যার আর অটোমেশন বানায়।",
       },
       "dream-build-solution": {
-        name: "ড্রিম বিল্ড সল্যুশন",
+        name: "ড্রিম বিল্ড সল্যুশনস",
         tag: "নির্মাণ উপকরণ",
         description: "নিজের বাড়ি হোক বা কারখানা, নির্মাণের সব উপকরণ দেয়।",
       },
@@ -225,7 +225,7 @@ const bn = {
           ["ইজি ট্রাক", "https://easytruck.xyz"],
           ["ইজি ব্রিক", "https://easybricks.xyz"],
           ["নেত্র সিস্টেমস", "https://netrosystems.com"],
-          ["ড্রিম বিল্ড সল্যুশন", null],
+          ["ড্রিম বিল্ড সল্যুশনস", "https://www.facebook.com/share/1cWR7Jn6i9/"],
         ],
       },
     ],
@@ -293,7 +293,7 @@ const en = {
         description: "Builds software and automation for industrial businesses.",
       },
       "dream-build-solution": {
-        name: "Dream Build Solution",
+        name: "Dream Build Solutions",
         tag: "Construction materials",
         description: "Supplies every material you need to build, whether it's a house or a factory.",
       },
@@ -449,7 +449,7 @@ const en = {
           ["Easy Truck", "https://easytruck.xyz"],
           ["Easy Brick", "https://easybricks.xyz"],
           ["Netro Systems", "https://netrosystems.com"],
-          ["Dream Build Solution", null],
+          ["Dream Build Solutions", "https://www.facebook.com/share/1cWR7Jn6i9/"],
         ],
       },
     ],
@@ -463,7 +463,7 @@ export const BRANDS_STATIC = [
   { id: "easy-truck", icon: "Truck", image: "/brand-easy-truck.webp", accent: "#0066FF", url: "https://easytruck.xyz", bg: "#F7D95C" },
   { id: "easy-brick", icon: "Building2", image: "/brand-easy-brick.webp", accent: "#FF5A00", url: "https://easybricks.xyz", bg: "#F5A97A" },
   { id: "netro-systems", icon: "Cpu", image: "/brand-netro.webp", accent: "#0066FF", url: "https://netrosystems.com", bg: "#B7BEFB" },
-  { id: "dream-build-solution", icon: "HardHat", image: "/brand-dream-build-solution.webp", accent: "#B88624", bg: "#101D30" },
+  { id: "dream-build-solution", icon: "HardHat", image: "/brand-dbs.webp", accent: "#8A6412", url: "https://www.facebook.com/share/1cWR7Jn6i9/", bg: "#EAD7A4" },
 ];
 
 export const TRANSPORT_FEATURE_ICONS = ["Route", "Gauge", "Satellite", "BrainCircuit", "Leaf"];
